@@ -1,0 +1,1 @@
+"""Spendly FastAPI application."""
